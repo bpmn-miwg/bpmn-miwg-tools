@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+	<head>
+    <!-- Used base rather than absolute urls to ease local, offline development -->
+    <base href="http://bpmn-miwg.github.io/bpmn-miwg-tools/testtool/"/>
+    
+		<link rel="stylesheet" href="../css/bootstrap.css"/>
+    <link rel="stylesheet" href="../css/highlightjs/github.css"/>
+		<link rel="stylesheet" href="../css/bpmn-miwg.css"/>
+	</head>
+	<body>
+		<div class="navbar">
+			<div class="navbar-inner">
+				<a class="brand" href="/bpmn-miwg-tools/">BPMN-MIWG</a>
+        <ul class="nav">
+          <li><a href="https://github.com/bpmn-miwg/bpmn-miwg-tools">Tools Home</a></li>
+          <li><a href="https://github.com/bpmn-miwg/bpmn-miwg-tools/tree/master/BPMN%202.0%20XML%20Compare">XML Compare</a></li>
+          <li><a href="https://github.com/bpmn-miwg/bpmn-miwg-tools/tree/master/XPathTestRunner">XPath</a></li>
+          <li><a href="https://github.com/bpmn-miwg/bpmn-miwg-tools/tree/master/bpmn-miwg-maven-plugin">Maven plugin</a></li>
+        </ul>
+			</div>
+		</div>
+<div class="testresults">
+   <div class="tool" data-vendor="IBM BlueWorks Live October 2026">
+      <h2>IBM BlueWorks Live October 2026</h2>
+      <div class="test" data-test="A.3.0" data-variant="Roundtrip">
+         <h3>A.3.0</h3>
+         <div class="info">
+            <h4>ANALYSIS: IBM BlueWorks Live October 2026-A.3.0-roundtrip (Tool: xpath)</h4>
+         </div>
+         <div class="ok">
+            <h4>  OK     : execute                                  Push (id: bpmn-b9d02136-b0d7-4b7f-ba30-93233d80e565)</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : selectFirstProcess                       Message: /bpmn:definitions/bpmn:process</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoExtensionElements               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-839075f0-a5b8-4720-8359-7ac81758fd0b&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoNonBPMNAttributes               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-839075f0-a5b8-4720-8359-7ac81758fd0b&apos;]</h4>
+         </div>
+         <div class="ok">
+            <h4>    OK     : selectFirstProcess                       Push (id: bpmn-839075f0-a5b8-4720-8359-7ac81758fd0b)</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : navigateElement                          Message: bpmn:startEvent[@name=&apos;Start Event&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoExtensionElements               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-c5491f32-9ee1-41ff-a40a-f870763070cf&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoNonBPMNAttributes               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-c5491f32-9ee1-41ff-a40a-f870763070cf&apos;]</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : navigateFollowingElement                 Message: bpmn:task[@name=&apos;Task 1&apos; and @id=&apos;bpmn-da12bbfb-a498-4892-830d-0373e8e2128b&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: navigateFollowingElement                 Message: There is no corresponding outgoing node for the sequence flow; Parameter: bpmn:outgoing[text()=&apos;bpmn-dca629a3-7179-440a-bc6c-1210c1db1ab4&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: navigateFollowingElement                 Message: There is no corresponding incoming node for the sequence flow; Parameter: bpmn:incoming[text()=&apos;bpmn-dca629a3-7179-440a-bc6c-1210c1db1ab4&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoExtensionElements               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-da12bbfb-a498-4892-830d-0373e8e2128b&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoNonBPMNAttributes               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-da12bbfb-a498-4892-830d-0373e8e2128b&apos;]</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : navigateFollowingElement                 Message: bpmn:subProcess[@name=&apos;Collapsed Sub-Process&apos; and @id=&apos;bpmn-d8ea04d5-015a-4295-acd2-33c9f7cb3d4d&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: navigateFollowingElement                 Message: There is no corresponding outgoing node for the sequence flow; Parameter: bpmn:outgoing[text()=&apos;bpmn-a759e7cb-5f57-400e-af80-c62631f77888&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: navigateFollowingElement                 Message: There is no corresponding incoming node for the sequence flow; Parameter: bpmn:incoming[text()=&apos;bpmn-a759e7cb-5f57-400e-af80-c62631f77888&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoExtensionElements               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-d8ea04d5-015a-4295-acd2-33c9f7cb3d4d&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoNonBPMNAttributes               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-d8ea04d5-015a-4295-acd2-33c9f7cb3d4d&apos;]</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : navigateBoundaryEvent                    Message: Boundary element &apos;Boundary Intermediate Event Non-Interrupting Message&apos; found</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoExtensionElements               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-daec8e43-3b81-429e-bb40-2d04d9a75948&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoNonBPMNAttributes               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-daec8e43-3b81-429e-bb40-2d04d9a75948&apos;]</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : checkMessageEvent                        Message: Message event definition</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : checkCancelActivity                      Message: Attribute cancelActivity=false</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : navigateFollowingElement                 Message: bpmn:task[@name=&apos;Task 3&apos; and @id=&apos;bpmn-caee6fee-bc96-476f-9a8b-b4231548d1cf&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: navigateFollowingElement                 Message: There is no corresponding outgoing node for the sequence flow; Parameter: bpmn:outgoing[text()=&apos;bpmn-ac18e50c-249d-4470-b0e1-910e77ce38a4&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: navigateFollowingElement                 Message: There is no corresponding incoming node for the sequence flow; Parameter: bpmn:incoming[text()=&apos;bpmn-ac18e50c-249d-4470-b0e1-910e77ce38a4&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoExtensionElements               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-caee6fee-bc96-476f-9a8b-b4231548d1cf&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoNonBPMNAttributes               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-caee6fee-bc96-476f-9a8b-b4231548d1cf&apos;]</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : navigateFollowingElement                 Message: bpmn:endEvent[@name=&apos;End Event 1&apos; and @id=&apos;bpmn-85a1a2ca-e6a0-477d-98c2-af56b145a7d5&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: navigateFollowingElement                 Message: There is no corresponding outgoing node for the sequence flow; Parameter: bpmn:outgoing[text()=&apos;bpmn-220657a5-e607-4b5f-b5f0-04e1a41bc365&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: navigateFollowingElement                 Message: There is no corresponding incoming node for the sequence flow; Parameter: bpmn:incoming[text()=&apos;bpmn-220657a5-e607-4b5f-b5f0-04e1a41bc365&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoExtensionElements               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-85a1a2ca-e6a0-477d-98c2-af56b145a7d5&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoNonBPMNAttributes               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-85a1a2ca-e6a0-477d-98c2-af56b145a7d5&apos;]</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : navigateBookmarkedElement                Message: #document/definitions[@id=&apos;id=&quot;bpmn-b9d02136-b0d7-4b7f-ba30-93233d80e565&quot;&apos;]/process[@id=&apos;id=&quot;bpmn-839075f0-a5b8-4720-8359-7ac81758fd0b&quot;&apos;]/subProcess[@id=&apos;id=&quot;bpmn-d8ea04d5-015a-4295-acd2-33c9f7cb3d4d&quot;&apos;]/</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoExtensionElements               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-d8ea04d5-015a-4295-acd2-33c9f7cb3d4d&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoNonBPMNAttributes               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-d8ea04d5-015a-4295-acd2-33c9f7cb3d4d&apos;]</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : navigateFollowingElement                 Message: bpmn:task[@name=&apos;Task 2&apos; and @id=&apos;bpmn-0f2e1832-6f12-4558-a0d2-d850fe6db3fe&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: navigateFollowingElement                 Message: There is no corresponding outgoing node for the sequence flow; Parameter: bpmn:outgoing[text()=&apos;bpmn-26c7ed41-33a1-4319-bb20-d1ae22c312ab&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: navigateFollowingElement                 Message: There is no corresponding incoming node for the sequence flow; Parameter: bpmn:incoming[text()=&apos;bpmn-26c7ed41-33a1-4319-bb20-d1ae22c312ab&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoExtensionElements               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-0f2e1832-6f12-4558-a0d2-d850fe6db3fe&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoNonBPMNAttributes               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-0f2e1832-6f12-4558-a0d2-d850fe6db3fe&apos;]</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : navigateFollowingElement                 Message: bpmn:endEvent[@name=&apos;End Event 1&apos; and @id=&apos;bpmn-85a1a2ca-e6a0-477d-98c2-af56b145a7d5&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: navigateFollowingElement                 Message: There is no corresponding outgoing node for the sequence flow; Parameter: bpmn:outgoing[text()=&apos;bpmn-60b377b7-f8bb-4ac7-b305-dc2030c129f3&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: navigateFollowingElement                 Message: There is no corresponding incoming node for the sequence flow; Parameter: bpmn:incoming[text()=&apos;bpmn-60b377b7-f8bb-4ac7-b305-dc2030c129f3&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoExtensionElements               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-85a1a2ca-e6a0-477d-98c2-af56b145a7d5&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoNonBPMNAttributes               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-85a1a2ca-e6a0-477d-98c2-af56b145a7d5&apos;]</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : navigateBookmarkedElement                Message: #document/definitions[@id=&apos;id=&quot;bpmn-b9d02136-b0d7-4b7f-ba30-93233d80e565&quot;&apos;]/process[@id=&apos;id=&quot;bpmn-839075f0-a5b8-4720-8359-7ac81758fd0b&quot;&apos;]/subProcess[@id=&apos;id=&quot;bpmn-d8ea04d5-015a-4295-acd2-33c9f7cb3d4d&quot;&apos;]/</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoExtensionElements               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-d8ea04d5-015a-4295-acd2-33c9f7cb3d4d&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoNonBPMNAttributes               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-d8ea04d5-015a-4295-acd2-33c9f7cb3d4d&apos;]</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : navigateBoundaryEvent                    Message: Boundary element &apos;Boundary Intermediate Event Interrupting Escalation&apos; found</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoExtensionElements               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-5959f1e5-cd00-466d-ba04-c808a2e3ae78&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoNonBPMNAttributes               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-5959f1e5-cd00-466d-ba04-c808a2e3ae78&apos;]</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : checkEscalationEvent                     Message: Escalation event definition</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : checkCancelActivity                      Message: Attribute cancelActivity=true</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : navigateFollowingElement                 Message: bpmn:task[@name=&apos;Task 4&apos; and @id=&apos;bpmn-3274e35b-9dc0-4c54-8f88-2677604520f0&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: navigateFollowingElement                 Message: There is no corresponding outgoing node for the sequence flow; Parameter: bpmn:outgoing[text()=&apos;bpmn-a56decc3-c000-46d0-b710-034e39440185&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: navigateFollowingElement                 Message: There is no corresponding incoming node for the sequence flow; Parameter: bpmn:incoming[text()=&apos;bpmn-a56decc3-c000-46d0-b710-034e39440185&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoExtensionElements               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-3274e35b-9dc0-4c54-8f88-2677604520f0&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoNonBPMNAttributes               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-3274e35b-9dc0-4c54-8f88-2677604520f0&apos;]</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : navigateFollowingElement                 Message: bpmn:endEvent[@name=&apos;End Event 2&apos; and @id=&apos;bpmn-92aa5481-110e-4768-8fb3-bbd14b702802&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: navigateFollowingElement                 Message: There is no corresponding outgoing node for the sequence flow; Parameter: bpmn:outgoing[text()=&apos;bpmn-96fbce58-4c0b-4ae3-8025-02fc04819ea9&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: navigateFollowingElement                 Message: There is no corresponding incoming node for the sequence flow; Parameter: bpmn:incoming[text()=&apos;bpmn-96fbce58-4c0b-4ae3-8025-02fc04819ea9&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoExtensionElements               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-92aa5481-110e-4768-8fb3-bbd14b702802&apos;]</h4>
+         </div>
+         <div class="finding">
+            <h4>FINDING: checkAutoNonBPMNAttributes               Message: Cannot find corresponding element in reference DOM; Parameter: //bpmn:*[@id=&apos;bpmn-92aa5481-110e-4768-8fb3-bbd14b702802&apos;]</h4>
+         </div>
+         <div class="ok">
+            <h4>OK     : doExecute                                Pop (id: bpmn-839075f0-a5b8-4720-8359-7ac81758fd0b)</h4>
+         </div>
+      </div>
+   </div>
+</div>
+    <script src="../js/jquery-1.9.1.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+    <script src="../js/highlight.pack.js"></script>
+    <script src="../js/bpmn-miwg.js"></script>	
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-68020511-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+	</body>
+</html>
