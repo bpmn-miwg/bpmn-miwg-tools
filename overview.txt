@@ -289,6 +289,20 @@ Yaoqiang BPMN Editor 4.0                                     B.1.0              
 Activiti Designer 5.14.1                                     A.3.0                0            5            0
 Activiti Designer 5.14.1                                     A.1.0                0            1            0
 Activiti Designer 5.14.1                                     A.2.0                0            3            0
+TAOM Process Studio 7.0.492                                  C.4.0                0          285          108
+TAOM Process Studio 7.0.492                                  A.3.0                0           20            0
+TAOM Process Studio 7.0.492                                  A.1.0                0           11            0
+TAOM Process Studio 7.0.492                                  C.1.1                0          189          139
+TAOM Process Studio 7.0.492                                  A.4.0                0            5            0
+TAOM Process Studio 7.0.492                                  B.2.0                0            7            0
+TAOM Process Studio 7.0.492                                  C.1.0                0          377          258
+TAOM Process Studio 7.0.492                                  A.2.0                0           19            0
+TAOM Process Studio 7.0.492                                  A.4.1                0           34           32
+TAOM Process Studio 7.0.492                                  C.6.0                0          273            1
+TAOM Process Studio 7.0.492                                  C.5.0                0          269            1
+TAOM Process Studio 7.0.492                                  B.1.0                0            7            1
+TAOM Process Studio 7.0.492                                  C.3.0                0           71           52
+TAOM Process Studio 7.0.492                                  C.2.0                0           11            0
 ModelFoundry 1.1.1                                           A.3.0                6           65            0
 ModelFoundry 1.1.1                                           A.1.0                0           28            0
 ModelFoundry 1.1.1                                           C.1.1               23          259           28
